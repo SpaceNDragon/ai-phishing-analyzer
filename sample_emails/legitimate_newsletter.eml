@@ -1,0 +1,20 @@
+From: "GitHub Security" <noreply@github.com>
+To: developer@acmecorp.in
+Return-Path: <noreply@github.com>
+Subject: [GitHub] Dependabot alert summary for your repositories
+Date: Sat, 19 Dec 2026 09:00:00 +0530
+Message-ID: <gh-digest-88412@github.com>
+Received: from out-1.smtp.github.com (192.30.252.192) by mx.acmecorp.in with ESMTPS; Sat, 19 Dec 2026 09:00:01 +0530
+Authentication-Results: mx.acmecorp.in; spf=pass; dkim=pass header.d=github.com; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello developer,
+
+Here is your weekly Dependabot security summary. No critical vulnerabilities were detected across your active repositories this week.
+
+You can review your alert preferences anytime at:
+https://github.com/settings/security_analysis
+
+Best,
+The GitHub Team
